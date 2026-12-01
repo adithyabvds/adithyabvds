@@ -248,48 +248,86 @@ Other              ██░░░░░░░░░░░░░░░░░░�
 ---
 
 
-<h2 align="center">🚀 Featured Projects</h2>
+
+<h2>🚀 Featured Projects</h2>
 
 <table align="center">
 <tr>
-<td align="center" width="50%">
-<a href="https://github.com/adithyabvds/AI-App-Compiler">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=adithyabvds&repo=AI-App-Compiler&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&icon_color=70a5fd&text_color=c9d1d9" width="100%" alt="AI App Compiler"/>
-</a>
+<td width="50%" valign="top">
+
+### 🤖 AI App Compiler
+
+AI-powered system that transforms natural language requirements into structured, validated application specifications.
+
+**Tech:** Python · FastAPI · React
+
+<a href="https://github.com/adithyabvds/AI-App-Compiler">View Repository →</a>
+
 </td>
-<td align="center" width="50%">
-<a href="https://github.com/adithyabvds/EduPro-Student-Segmentation-Recommendation-System">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=adithyabvds&repo=EduPro-Student-Segmentation-Recommendation-System&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&icon_color=70a5fd&text_color=c9d1d9" width="100%" alt="EduPro"/>
-</a>
+<td width="50%" valign="top">
+
+### 🎓 EduPro
+
+Student segmentation and recommendation system using machine learning for educational analytics.
+
+**Tech:** Python · Machine Learning · Analytics
+
+<a href="https://github.com/adithyabvds/EduPro-Student-Segmentation-Recommendation-System">View Repository →</a>
+
 </td>
 </tr>
 
 <tr>
-<td align="center" width="50%">
-<a href="https://github.com/adithyabvds/Customer-Segmentation-Churn-Pattern-Analytics-in-European-Banking">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=adithyabvds&repo=Customer-Segmentation-Churn-Pattern-Analytics-in-European-Banking&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&icon_color=70a5fd&text_color=c9d1d9" width="100%" alt="Banking Analytics"/>
-</a>
+<td width="50%" valign="top">
+
+### 🏦 Banking Analytics
+
+Customer segmentation and churn pattern analytics in European banking.
+
+**Tech:** Python · Machine Learning · Data Analytics
+
+<a href="https://github.com/adithyabvds/Customer-Segmentation-Churn-Pattern-Analytics-in-European-Banking">View Repository →</a>
+
 </td>
-<td align="center" width="50%">
-<a href="https://github.com/adithyabvds/Restaurant-Cost-Structure-and-Channel-Wise-Profitability-Analytics">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=adithyabvds&repo=Restaurant-Cost-Structure-and-Channel-Wise-Profitability-Analytics&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&icon_color=70a5fd&text_color=c9d1d9" width="100%" alt="Restaurant Analytics"/>
-</a>
+<td width="50%" valign="top">
+
+### 🍽️ Restaurant Analytics
+
+Cost structure and channel-wise profitability analysis.
+
+**Tech:** Python · LightGBM · Data Analytics
+
+<a href="https://github.com/adithyabvds/Restaurant-Cost-Structure-and-Channel-Wise-Profitability-Analytics">View Repository →</a>
+
 </td>
 </tr>
 
 <tr>
-<td align="center" width="50%">
-<a href="https://github.com/adithyabvds/6G-Smart-Manufacturing-Analytics">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=adithyabvds&repo=6G-Smart-Manufacturing-Analytics&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&icon_color=70a5fd&text_color=c9d1d9" width="100%" alt="6G Smart Manufacturing"/>
-</a>
+<td width="50%" valign="top">
+
+### 🏭 6G Smart Manufacturing
+
+Data-driven analytics for smart manufacturing environments.
+
+**Tech:** Python · Machine Learning · Industrial Analytics
+
+<a href="https://github.com/adithyabvds/6G-Smart-Manufacturing-Analytics">View Repository →</a>
+
 </td>
-<td align="center" width="50%">
-<a href="https://github.com/adithyabvds/DhwaniX_IndoML">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=adithyabvds&repo=DhwaniX_IndoML&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&icon_color=70a5fd&text_color=c9d1d9" width="100%" alt="DhwaniX IndoML"/>
-</a>
+<td width="50%" valign="top">
+
+### 🎙️ DhwaniX IndoML
+
+Indian language speech dataset and related research development.
+
+**Tech:** Speech Data · AI · Dataset Engineering
+
+<a href="https://github.com/adithyabvds/DhwaniX_IndoML">View Repository →</a>
+
 </td>
 </tr>
 </table>
+
 
 ### 🌟 Project Highlights
 
@@ -305,3 +343,65 @@ Other              ██░░░░░░░░░░░░░░░░░░�
 ---
 
 
+
+<h2 align="center">📈 GitHub Statistics</h2>
+
+---
+
+
+## 📂 All Repositories at a Glance
+
+| 🚀 Repository | 🏷️ Domain | 💻 Primary Stack | 🌐 |
+|:---|:---|:---|:---:|
+| [AI-App-Compiler](https://github.com/adithyabvds/AI-App-Compiler) | 🤖 Generative AI | Python · FastAPI · React · SQLite | 🌐 |
+| [EduPro](https://github.com/adithyabvds/EduPro-Student-Segmentation-Recommendation-System) | 🎓 Education Analytics | Python · Scikit-learn · Machine Learning | 🌐 |
+| [European Banking Analytics](https://github.com/adithyabvds/Customer-Segmentation-Churn-Pattern-Analytics-in-European-Banking) | 🏦 Banking Analytics | Python · ML · Predictive Analytics | 🌐 |
+| [Restaurant Profitability Analytics](https://github.com/adithyabvds/Restaurant-Cost-Structure-and-Channel-Wise-Profitability-Analytics) | 🍽️ Hospitality | Python · LightGBM · Analytics | 🌐 |
+| [6G Smart Manufacturing](https://github.com/adithyabvds/6G-Smart-Manufacturing-Analytics) | 🏭 Industrial AI | Python · Machine Learning · Telemetry | 🌐 |
+| [DhwaniX IndoML](https://github.com/adithyabvds/DhwaniX_IndoML) | 🎙️ Speech AI / Research | Speech Data · AI · Dataset Engineering | 🌐 |
+| [DhwaniX IndoML Dataset](https://github.com/adithyabvds/DhwaniX_IndoML_Dataset) | 🎙️ Speech Dataset | Dataset Engineering · Research | 🌐 |
+| [Retail Sales Performance Analytics](https://github.com/adithyabvds/Retail-Sales-Performance-Analytics) | 🛍️ Retail Analytics | Power BI · Python · Pandas · Excel | 🌐 |
+| [Customer Retention & Churn Analysis](https://github.com/adithyabvds/Customer-Retention-and-Churn-Analysis) | 📊 Customer Analytics | Data Science · Churn Analysis | 🌐 |
+| [Customer Behaviour & Marketing Funnel](https://github.com/adithyabvds/Customer-Behaviour-and-Marketing-Funnel-Analysis) | 📈 Marketing Analytics | Python · Power BI · Pandas · NumPy | 🌐 |
+| [OpenMediaVault NAS](https://github.com/adithyabvds/OpenMediaVault-NAS) | 🖥️ Linux / Infrastructure | Debian · OpenMediaVault · Samba · SSH | 🌐 |
+| [Portfolio Website](https://github.com/adithyabvds/adithyabvds.github.io) | 🌐 Web Development | React · Vite · TypeScript | 🌐 |
+| [ADV](https://github.com/adithyabvds/ADV) | 📁 Development | See Repository | 🌐 |
+| [D3 Lab](https://github.com/adithyabvds/D3-LAB-05-24SSDS415003) | 🎓 Academic / Coursework | See Repository | 🌐 |
+| [GitHub Profile](https://github.com/adithyabvds/adithyabvds) | 👨‍💻 Profile Repository | Markdown · GitHub README | 🌐 |
+
+---
+
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/adithyabvds">
+<img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+<a href="https://adithyabvds.github.io">
+<img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+</a>
+
+<a href="mailto:adithyabvds@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<br/><br/>
+
+**💬 Always open to discussing Data Science, Machine Learning, AI Engineering, research collaborations, and innovative technology projects.**
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
+
+**⭐ If you find my work useful, consider giving a repository a star!**
+
+[Adithya B V](https://github.com/adithyabvds) · Data Scientist | ML Engineer | AI Product Builder
+
+</div>
