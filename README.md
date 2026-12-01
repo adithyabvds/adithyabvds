@@ -55,11 +55,6 @@ Open_to      :
   - Full-Time Opportunities
 ```
 
-
-## 👨‍💻 About Me
-
-- 🚀 **Currently Building:** [AI App Compiler](https://github.com/adithyabvds/AI-App-Compiler) — An AI-powered platform that translates natural language requirements into structured, validated application specifications through a multi-stage architecture generation pipeline.
-
 - 🎓 **Education:** Pursuing a **B.Sc. (Hons.) in Data Science & Analytics** at **MS Ramaiah University of Applied Sciences, Bengaluru, India**.
 
 - 🤖 **Areas of Interest:** Developing intelligent applications, predictive models, and scalable data-driven solutions to address real-world business and industry challenges.
